@@ -1,0 +1,1 @@
+This lab focused on examining both sides of a ping and comparing them. I checked to make sure that the MAC addresses provided by Wireshark were correct, and that the source and destination MAC addresses are consistent despite what PC you view them from. This lab used all of the same commands as Lab 3.1: ping, arp -d, and ipconfig.
