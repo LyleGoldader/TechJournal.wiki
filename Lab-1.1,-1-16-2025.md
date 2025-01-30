@@ -1,0 +1,1 @@
+Completed the Network Connectivity Testing Lab. In this lab we testing basic commands such as ipconfig and ping to understand how we interact with other IP addresses over the network. Commands I found useful: ping, inconfig, nslookup, ipconfig /all.
