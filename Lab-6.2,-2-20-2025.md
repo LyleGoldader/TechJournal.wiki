@@ -1,0 +1,5 @@
+The goal of this lab was to emulate our network here at Champlain. We created multiple subnetworks using three routers, gigabyte ethernet connections, and serial connections. I learned better how to use subnet masks to separate the amount of IPs on each network. In this case, we used a Subnet Mask of 255.255.255.224 providing us with 32 IPs per subnet. I learned how to incorporate RIP routing into a router so that all of the routers on the greater network can talk to each other. I also learned how to add serial module connections to routers. From doing all of this I was able to ping between different subnets. I also learned how to send Simple PDUs in Packet Tracer.\
+**Things to Remember:**\
+RIP Routing: Set the Network Address in a router by opening the router, going to config, go to Routing, RIP, then input the Network Address.\
+Serial Connections: Use serial connections to connect routers to each other. Add a serial module by using the NM-2T module. Serial connections need their own sets of IPs.\
+Simple PDUs: Send a Simple PDU in Packet Tracer by clicking the envelope on the top row, and clicking the two things that you want to talk to each other.
