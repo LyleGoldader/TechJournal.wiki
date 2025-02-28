@@ -1,0 +1,5 @@
+**Purpose of Lab:** Create a network for some imaginary company with two main locations, one in Mumbai, and one in North America.\
+**What We Did:** Created various LANs with subnet masks according to how many hosts the departments required for their LANs. Connected the North American LANs to a router and connected the Mumbai LANs to another router. Finally, we connected the two routers using Static Routing to make sure they could communicate properly.\
+\
+**Things to Remember:**
+* Static Routing: To connect 2 routers you can use static routing. This essentially tells one router what to do with a packet if it does not recognize the network address as connected to it via any LANs. You need to provide the following information: Network Address, Subnet Mask, and Next Hop. The next hop tells the router what IP to send the packets to so that they can then be dealt with there. In the case of connecting 2 routers, the next hop would be the IP address assigned to the serial port on the other router. So if you were setting up static routing for our North American router, the next hop address would be the IP address assigned to the serial port on the Mumbai router.
