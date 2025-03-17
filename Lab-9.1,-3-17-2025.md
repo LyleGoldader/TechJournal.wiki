@@ -1,0 +1,3 @@
+**Goal of Lab:** Understanding static routing in routers.\
+**What we did:** Using the given packet tracer file we added static routing to each of the three routers. We did this using the command line interface instead of the static routing tab on the configuration page.\
+**How to set up static routing:** First, you need the following information. The network address you are routing to, the subnet mask, and the next-hop address which is the IP address of the serial interface on the router. Using the command line interface type "enable", then type "config terminal", then type "ip route <network-address> <subnet-mask> <next-hop>" replacing those prompts with the information you prepared.
